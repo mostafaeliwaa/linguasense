@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+FinetunedModel/
+faiss_reviews_index/
+datasets/
+*.csv
+.env
